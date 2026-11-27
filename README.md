@@ -16,17 +16,6 @@
   <a href="https://forall-labs.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-forall-dark.svg"><img src="assets/link-forall-light.svg" height="34" alt="Forall Labs"></picture></a>
 </p>
 
-<!-- oss:count:start -->
-<p>
-<a href="https://github.com/SajjadPSavoji/open-source-contributions">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/oss-count-dark.svg">
-    <img src="assets/oss-count-light.svg" width="100%" alt="My merged open-source pull requests">
-  </picture>
-</a>
-</p>
-<!-- oss:count:end -->
-
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
@@ -107,17 +96,17 @@ I'm an **AI Research Scientist** with 6+ years of experience training, post-trai
 <!-- oss:top:start -->
 ## Open-source contributions
 
-30 pull requests merged into 27 open-source projects. The 5 biggest by GitHub stars:
+30 pull requests merged into 27 open-source projects. The biggest:
 
-| Project | Stars | Merged PRs |
-|:--|--:|:--|
-| **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** | 121k | [#797](https://github.com/addyosmani/agent-skills/pull/797) |
-| **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** | 91k | [#19227](https://github.com/cheaper-inference/OmniRoute/pull/19227) |
-| **[unslothai/unsloth](https://github.com/unslothai/unsloth)** | 80k | [#18693](https://github.com/unslothai/unsloth/pull/18693) |
-| **[roboflow/supervision](https://github.com/roboflow/supervision)** | 52k | [#3023](https://github.com/roboflow/supervision/pull/3023) [#2886](https://github.com/roboflow/supervision/pull/2886) |
-| **[nesquena/hermes-webui](https://github.com/nesquena/hermes-webui)** | 20k | [#8979](https://github.com/nesquena/hermes-webui/pull/8979) |
+<p>
+<a href="https://github.com/addyosmani/agent-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-1-dark.svg"><img src="assets/oss-top-1-light.svg" width="100%" alt="addyosmani/agent-skills: 121k stars, 1 merged PRs"></picture></a>
+<a href="https://github.com/cheaper-inference/OmniRoute"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-2-dark.svg"><img src="assets/oss-top-2-light.svg" width="100%" alt="cheaper-inference/OmniRoute: 91k stars, 1 merged PRs"></picture></a>
+<a href="https://github.com/unslothai/unsloth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-3-dark.svg"><img src="assets/oss-top-3-light.svg" width="100%" alt="unslothai/unsloth: 80k stars, 1 merged PRs"></picture></a>
+<a href="https://github.com/roboflow/supervision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-4-dark.svg"><img src="assets/oss-top-4-light.svg" width="100%" alt="roboflow/supervision: 52k stars, 2 merged PRs"></picture></a>
+<a href="https://github.com/nesquena/hermes-webui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-5-dark.svg"><img src="assets/oss-top-5-light.svg" width="100%" alt="nesquena/hermes-webui: 20k stars, 1 merged PRs"></picture></a>
+</p>
 
-<sub>Updated automatically after every merge. <a href="https://github.com/SajjadPSavoji/open-source-contributions">All 27 projects →</a></sub>
+<sub>Ranked by GitHub stars and updated after every merge. <a href="https://github.com/SajjadPSavoji/open-source-contributions">All 27 projects →</a></sub>
 <!-- oss:top:end -->
 
 ## Recent
