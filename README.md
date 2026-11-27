@@ -16,6 +16,17 @@
   <a href="https://forall-labs.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-forall-dark.svg"><img src="assets/link-forall-light.svg" height="34" alt="Forall Labs"></picture></a>
 </p>
 
+<!-- oss:count:start -->
+<p>
+<a href="https://github.com/SajjadPSavoji/open-source-contributions">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/oss-count-dark.svg">
+    <img src="assets/oss-count-light.svg" width="100%" alt="My merged open-source pull requests">
+  </picture>
+</a>
+</p>
+<!-- oss:count:end -->
+
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
@@ -92,6 +103,22 @@ I'm an **AI Research Scientist** with 6+ years of experience training, post-trai
   <img src="assets/toolbox-light.svg" width="100%" alt="Toolbox. Training: PyTorch, JAX, DeepSpeed, FSDP, TRL, PEFT, LoRA/QLoRA, SFT, DPO, GRPO. Serving and agents: vLLM, SGLang, TensorRT, Triton, LangGraph, MCP, RAG, LLM-as-a-judge. Robotics: Isaac Sim, MuJoCo, ManiSkill, OmniGibson, LeRobot, CALVIN, ROS 2. Vision: SAM2, DINOv2, Diffusers, Open3D, PyTorch3D, OpenCV, OpenGL. Infra: Python, C++, AWS, Slurm, Kubernetes, Ray, Docker, Weights and Biases.">
 </picture>
 </p>
+
+<!-- oss:top:start -->
+## Open-source contributions
+
+30 pull requests merged into 27 open-source projects. The 5 biggest by GitHub stars:
+
+| Project | Stars | Merged PRs |
+|:--|--:|:--|
+| **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** | 121k | [#797](https://github.com/addyosmani/agent-skills/pull/797) |
+| **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** | 91k | [#19227](https://github.com/cheaper-inference/OmniRoute/pull/19227) |
+| **[unslothai/unsloth](https://github.com/unslothai/unsloth)** | 80k | [#18693](https://github.com/unslothai/unsloth/pull/18693) |
+| **[roboflow/supervision](https://github.com/roboflow/supervision)** | 52k | [#3023](https://github.com/roboflow/supervision/pull/3023) [#2886](https://github.com/roboflow/supervision/pull/2886) |
+| **[nesquena/hermes-webui](https://github.com/nesquena/hermes-webui)** | 20k | [#8979](https://github.com/nesquena/hermes-webui/pull/8979) |
+
+<sub>Updated automatically after every merge. <a href="https://github.com/SajjadPSavoji/open-source-contributions">All 27 projects →</a></sub>
+<!-- oss:top:end -->
 
 ## Recent
 
