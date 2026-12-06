@@ -96,17 +96,17 @@ I'm an **AI Research Scientist** with 6+ years of experience training, post-trai
 <!-- oss:top:start -->
 ## Open-source contributions
 
-35 pull requests merged into 32 open-source projects. The biggest:
+36 pull requests merged into 33 open-source projects. The biggest:
 
 <p>
 <a href="https://github.com/addyosmani/agent-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-1-dark.svg"><img src="assets/oss-top-1-light.svg" width="100%" alt="addyosmani/agent-skills: 123k stars, 1 merged PRs"></picture></a>
 <a href="https://github.com/thedotmack/claude-mem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-2-dark.svg"><img src="assets/oss-top-2-light.svg" width="100%" alt="thedotmack/claude-mem: 122k stars, 1 merged PRs"></picture></a>
-<a href="https://github.com/cheaper-inference/OmniRoute"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-3-dark.svg"><img src="assets/oss-top-3-light.svg" width="100%" alt="cheaper-inference/OmniRoute: 92k stars, 1 merged PRs"></picture></a>
-<a href="https://github.com/unslothai/unsloth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-4-dark.svg"><img src="assets/oss-top-4-light.svg" width="100%" alt="unslothai/unsloth: 81k stars, 1 merged PRs"></picture></a>
+<a href="https://github.com/cheaper-inference/OmniRoute"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-3-dark.svg"><img src="assets/oss-top-3-light.svg" width="100%" alt="cheaper-inference/OmniRoute: 93k stars, 1 merged PRs"></picture></a>
+<a href="https://github.com/unslothai/unsloth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-4-dark.svg"><img src="assets/oss-top-4-light.svg" width="100%" alt="unslothai/unsloth: 82k stars, 1 merged PRs"></picture></a>
 <a href="https://github.com/roboflow/supervision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-5-dark.svg"><img src="assets/oss-top-5-light.svg" width="100%" alt="roboflow/supervision: 52k stars, 2 merged PRs"></picture></a>
 </p>
 
-<sub>Ranked by GitHub stars and updated after every merge. <a href="https://github.com/SajjadPSavoji/open-source-contributions">All 32 projects →</a></sub>
+<sub>Ranked by GitHub stars and updated after every merge. <a href="https://github.com/SajjadPSavoji/open-source-contributions">All 33 projects →</a></sub>
 <!-- oss:top:end -->
 
 ## Recent
