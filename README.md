@@ -96,7 +96,7 @@ I'm an **AI Research Scientist** with 6+ years of experience training, post-trai
 <!-- oss:top:start -->
 ## Open-source contributions
 
-51 pull requests merged into 45 open-source projects. The biggest:
+52 pull requests merged into 46 open-source projects. The biggest:
 
 <p>
 <a href="https://github.com/addyosmani/agent-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-1-dark.svg"><img src="assets/oss-top-1-light.svg" width="100%" alt="addyosmani/agent-skills: 125k stars, 1 merged PRs"></picture></a>
@@ -106,7 +106,7 @@ I'm an **AI Research Scientist** with 6+ years of experience training, post-trai
 <a href="https://github.com/roboflow/supervision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-5-dark.svg"><img src="assets/oss-top-5-light.svg" width="100%" alt="roboflow/supervision: 52k stars, 2 merged PRs"></picture></a>
 </p>
 
-<sub>Ranked by GitHub stars and updated after every merge. <a href="https://github.com/SajjadPSavoji/open-source-contributions">All 45 projects →</a></sub>
+<sub>Ranked by GitHub stars and updated after every merge. <a href="https://github.com/SajjadPSavoji/open-source-contributions">All 46 projects →</a></sub>
 <!-- oss:top:end -->
 
 ## Recent
