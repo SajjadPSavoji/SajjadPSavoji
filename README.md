@@ -102,7 +102,7 @@ I'm an **AI Research Scientist** with 6+ years of experience training, post-trai
 <a href="https://github.com/addyosmani/agent-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-1-dark.svg"><img src="assets/oss-top-1-light.svg" width="100%" alt="addyosmani/agent-skills: 128k stars, 1 merged PRs"></picture></a>
 <a href="https://github.com/thedotmack/claude-mem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-2-dark.svg"><img src="assets/oss-top-2-light.svg" width="100%" alt="thedotmack/claude-mem: 125k stars, 1 merged PRs"></picture></a>
 <a href="https://github.com/cheaper-inference/OmniRoute"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-3-dark.svg"><img src="assets/oss-top-3-light.svg" width="100%" alt="cheaper-inference/OmniRoute: 99k stars, 3 merged PRs"></picture></a>
-<a href="https://github.com/unslothai/unsloth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-4-dark.svg"><img src="assets/oss-top-4-light.svg" width="100%" alt="unslothai/unsloth: 86k stars, 1 merged PRs"></picture></a>
+<a href="https://github.com/unslothai/unsloth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-4-dark.svg"><img src="assets/oss-top-4-light.svg" width="100%" alt="unslothai/unsloth: 87k stars, 1 merged PRs"></picture></a>
 <a href="https://github.com/tesseract-ocr/tesseract"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-top-5-dark.svg"><img src="assets/oss-top-5-light.svg" width="100%" alt="tesseract-ocr/tesseract: 78k stars, 1 merged PRs"></picture></a>
 </p>
 
